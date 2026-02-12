@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cumple 23 Amor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <section class="card" role="application" aria-label="Tarjeta de San Valentín">
+      <header class="top">
+        <div class="dots">
+          <span></span><span></span><span></span>
+        </div>
+        <small class="hint">💗</small>
+      </header>
+
+      <div class="stage" id="stage">
+        <!-- Canvas (corazón) -->
+        <canvas id="heartCanvas" width="900" height="900"></canvas>
+
+        <!-- Árbol -->
+        <div class="tree" aria-hidden="true">
+          <div class="trunk"></div>
+
+        
+          <div class="branch b3"></div>
+          <div class="branch b4"></div>
+          <div class="branch b5"></div>
+          <div class="branch b6"></div>
+
+          <div class="twig t1"></div>
+          <div class="twig t2"></div>
+          <div class="twig t3"></div>
+          <div class="twig t4"></div>
+          <div class="twig t5"></div>
+          <div class="twig t6"></div>
+          <div class="twig t7"></div>
+          <div class="twig t8"></div>
+        </div>
+
+        <!-- Botón -->
+        <button id="startBtn" class="startBtn" type="button">
+          <span class="pulse"></span>
+          Felices 23 adelantados amor
+        </button>
+
+        <!-- Carta -->
+        <article id="letter" class="letter" aria-live="polite">
+          <h2 id="toName"></h2>
+          <p id="typeText"></p>
+
+          <div class="counter">
+            <div class="counterTitle">Mi amor nació hace…</div>
+            <div class="counterGrid">
+              <div class="box"><div id="d">0</div><span>Días</span></div>
+              <div class="box"><div id="h">0</div><span>Horas</span></div>
+              <div class="box"><div id="m">0</div><span>Min</span></div>
+              <div class="box"><div id="s">0</div><span>Seg</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="foot">Hecho con amor By_Branly ✨</footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
